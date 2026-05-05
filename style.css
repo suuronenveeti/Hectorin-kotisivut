@@ -1,0 +1,17 @@
+body {
+  background-color: rgb(207, 232, 252);
+  margin: 20px;
+  font-family: sans-serif;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.gallery img {
+  height: 300px;
+  width: auto;
+  margin: 10px;
+}
